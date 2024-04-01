@@ -1,6 +1,6 @@
 Welcome to the the web is for everyone interactive-functionality wiki! we gaan voor een opdrachtgever Ontwerpen en maken een interactieve toepassing die voor iedereen toegankelijk is.
 
-Mijn team:
+### Mijn team:
 
 Akiko Schermer
 
