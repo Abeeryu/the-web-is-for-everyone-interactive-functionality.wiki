@@ -2,21 +2,24 @@ Welcome to the the web is for everyone interactive-functionality wiki! we gaan v
 
 ### Mijn team:
 
-Akiko Schermer
+Akiko Schermer - Alisa Afanasieva - Daan Jacobs - Inez El-Azzouzi - Jesse Leeuwerink - Rutger Kock - Tessa van der Graaf - Tom Deeterink
 
-Alisa Afanasieva
+## DOD:
 
-Daan Jacobs
+Deze opdracht is done als:
 
-Inez El-Azzouzi
+**DONE!** 1. Jouw gebruikers kunnen iets achterlaten of toevoegen op jouw website (user generated content).
 
-Jesse Leeuwerink
+**DONE!** 2. Je website is online gepubliceerd.
 
-Rutger Kock
+**DONE!** 3. Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki.
 
-Tessa van der Graaf
+**DONE!** 4. Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express, EJS en een REST API en HTML, CSS en misschien client-side JS.
 
-Tom Deeterink
+**DONE!** 5. Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki.
+
+**DONE!** 6. Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast.
+
 
 ## Live URL:
 
